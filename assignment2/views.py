@@ -12,15 +12,16 @@ def index(request):
         user_text = request.POST.get('user_text', '')
 
         # ── STUDENT CODE START ──────────────────────────
-        # TASK: Analyze the string
-        # - Calculate the length of the string
-        # - Convert to uppercase
-        # - Convert to lowercase
-        # - Reverse the string
-        # - Count vowels (a, e, i, o, u — case insensitive)
-        # Store each in the corresponding variable
-        pass  # ← Remove this line when you write your code
-        # ── STUDENT CODE END ────────────────────────────
+       
+        
+        length = len( user_text)
+        uppercase =  user_text.upper()
+        lowercase =  user_text.lower()
+        reversed_text =  user_text[::-1]
+        vowel_count = user_text.count("a")+ user_text.count("e")+user_text.count("i")+user_text.count("o")+ user_text.count("u")
+        
+        
+            # ── STUDENT CODE END ────────────────────────────
 
     context = {
         'user_text': user_text,

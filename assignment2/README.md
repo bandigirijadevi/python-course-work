@@ -15,7 +15,7 @@ Open `views.py` in this folder and find:
 1. Calculate the length of the string using `len()`
 2. Convert the string to uppercase using `.upper()`
 3. Convert the string to lowercase using `.lower()`
-4. Reverse the string (hint: use slicing with `[::-1]`)
+4. Reverse the string (hint: use slicing with `:[:-1]`)
 5. Count the vowels (a, e, i, o, u) — make it case-insensitive so it counts both uppercase and lowercase vowels
 6. Store each result in its corresponding variable
 

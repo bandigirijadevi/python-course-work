@@ -11,12 +11,24 @@ def index(request):
         number = request.POST.get('number', '')
 
         # ── STUDENT CODE START ──────────────────────────
-        # TASK: Check divisibility properties
-        # - Check if even or odd → store "Even" or "Odd" in is_even
-        # - Check divisibility by 3 → store True/False in div_by_3
-        # - Check divisibility by 5 → store True/False in div_by_5
-        # - Check divisibility by both 3 and 5 → store True/False in div_by_both
-        pass  # ← Remove this line when you write your code
+        number  =int(number)
+       
+        if number % 2 == 0:
+           is_even = "Even"
+        else :
+           is_even = "Odd"
+        if number % 15 == 0:
+            div_by_both = True
+        if number % 3 == 0:
+           div_by_3 = True
+        if number % 5 == 0:
+            div_by_5 = True
+        
+        
+       
+       
+       
+       
         # ── STUDENT CODE END ────────────────────────────
 
     context = {
